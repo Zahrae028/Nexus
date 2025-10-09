@@ -70,24 +70,24 @@
 
     <!-- Mobile Menu -->
     <div class="mobile-menu hidden">
-        <button class="mobile-menu-close">
+        <button class="mobile-menu-close" aria-label="menu">
             <i class="fas fa-times"></i>
         </button>
-        <a href="#home">Home</a>
-        <a href="#features">Features</a>
-        <a href="#games">Games</a>
-        <a href="#teams">Teams</a>
-        <a href="#tournaments">Tournaments</a>
-        <a href="#contact">Contact</a>
+        <a href="../index.html">Home</a>
+        <a href="../pages/features.html">Features</a>
+        <a href="../pages/games.html">Games</a>
+        <a href="../pages/teams.html">Teams</a>
+        <a href="../pages/tournaments.html">Tournaments</a>
+        <a href="../pages/contacts.html">Contact</a>
         <div class="mt-8 flex flex-col space-y-4">
-            <button class="px-6 py-3 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Login</button>
-            <button class="px-6 py-3 rounded-lg btn-primary text-dark-bg font-bold">Sign Up</button>
+            <button onclick="window.location.href='../pages/log.html'" class="px-6 py-3 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Login</button>
+            <button onclick="window.location.href='../pages/sign.html'"  class="px-6 py-3 rounded-lg btn-primary text-dark-bg font-bold">Sign Up</button>
         </div>
     </div>
 
         <!-- Games Section -->
-    <section id="games" class="py-16">
-        <div class="container mx-auto px-6">
+    <section id="games" class="py-16 pt-24 pb-16 md:pt-32 md:pb-24 relative overflow-hidden">
+        <div class="container mx-auto px-6 ">
             <h2 class="text-3xl md:text-4xl font-orbitron font-bold text-center mb-4 section-title">POPULAR GAMES</h2>
             <p class="text-center text-gray-400 max-w-2xl mx-auto mb-12">Compete in your favorite games across multiple genres and platforms.</p>
             
@@ -97,7 +97,7 @@
                     <div class="game-card-content absolute bottom-0 left-0 p-6 w-full">
                         <h3 class="text-2xl font-bold mb-2">Valorant</h3>
                         <p class="text-gray-300 mb-4">Tactical FPS by Riot Games</p>
-                        <button class="px-4 py-2 rounded-lg bg-neon-blue text-dark-bg font-bold">Join Tournament</button>
+                        <button class="px-4 py-2 btn-primary rounded-lg bg-neon-blue text-dark-bg font-bold">Join Tournament</button>
                     </div>
                 </div>
                 
@@ -106,7 +106,7 @@
                     <div class="game-card-content absolute bottom-0 left-0 p-6 w-full">
                         <h3 class="text-2xl font-bold mb-2">League of Legends</h3>
                         <p class="text-gray-300 mb-4">MOBA by Riot Games</p>
-                        <button class="px-4 py-2 rounded-lg bg-neon-blue text-dark-bg font-bold">Join Tournament</button>
+                        <button class="px-4 py-2 btn-primary rounded-lg bg-neon-blue text-dark-bg font-bold">Join Tournament</button>
                     </div>
                 </div>
                 
@@ -115,7 +115,7 @@
                     <div class="game-card-content absolute bottom-0 left-0 p-6 w-full">
                         <h3 class="text-2xl font-bold mb-2">Counter-Strike 2</h3>
                         <p class="text-gray-300 mb-4">Tactical FPS by Valve</p>
-                        <button class="px-4 py-2 rounded-lg bg-neon-blue text-dark-bg font-bold">Join Tournament</button>
+                        <button class="px-4 py-2 btn-primary rounded-lg bg-neon-blue text-dark-bg font-bold">Join Tournament</button>
                     </div>
                 </div>
                 
@@ -124,7 +124,48 @@
                     <div class="game-card-content absolute bottom-0 left-0 p-6 w-full">
                         <h3 class="text-2xl font-bold mb-2">Fortnite</h3>
                         <p class="text-gray-300 mb-4">Battle Royale by Epic Games</p>
-                        <button class="px-4 py-2 rounded-lg bg-neon-blue text-dark-bg font-bold">Join Tournament</button>
+                        <button class="px-4 py-2 btn-primary rounded-lg bg-neon-blue text-dark-bg font-bold">Join Tournament</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container mx-auto px-6" style="margin-top: 20px;">
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="game-card h-80 rounded-xl overflow-hidden relative">
+                    <img src="../images/Dota 2.jpg" alt="Valorant" class="w-full h-full object-cover">
+                    <div class="game-card-content absolute bottom-0 left-0 p-6 w-full">
+                        <h3 class="text-2xl font-bold mb-2">DOTA</h3>
+                        <p class="text-gray-300 mb-4">MOBA by Valve Corporation</p>
+                        <button class="px-4 py-2 btn-primary rounded-lg bg-neon-blue text-dark-bg font-bold">Join Tournament</button>
+                    </div>
+                </div>
+                
+                <div class="game-card h-80 rounded-xl overflow-hidden relative">
+                    <img src="../images/Street Fighter 6 attira 1 milione di giocatori durante il weekend di lancio.jpg" alt="League of Legends" class="w-full h-full object-cover">
+                    <div class="game-card-content absolute bottom-0 left-0 p-6 w-full">
+                        <h3 class="text-2xl font-bold mb-2">Street Fighter</h3>
+                        <p class="text-gray-300 mb-4">MOBA by Valve Corporation</p>
+                        <button class="px-4 py-2 btn-primary rounded-lg bg-neon-blue text-dark-bg font-bold">Join Tournament</button>
+                    </div>
+                </div>
+                
+                <div class="game-card h-80 rounded-xl overflow-hidden relative">
+                    <img src="../images/Rocket League 🚀⚽️🚘.jpg" alt="CS:GO" class="w-full h-full object-cover">
+                    <div class="game-card-content absolute bottom-0 left-0 p-6 w-full">
+                        <h3 class="text-2xl font-bold mb-2">Rocket League</h3>
+                        <p class="text-gray-300 mb-4">Sports/Car Soccer Game by Psyonix</p>
+                        <button class="px-4 py-2 btn-primary rounded-lg bg-neon-blue text-dark-bg font-bold">Join Tournament</button>
+                    </div>
+                </div>
+                
+                <div class="game-card h-80 rounded-xl overflow-hidden relative">
+                    <img src="../images/téléchargement.jpg" alt="Fortnite" class="w-full h-full object-cover">
+                    <div class="game-card-content absolute bottom-0 left-0 p-6 w-full">
+                        <h3 class="text-2xl font-bold mb-2">Apex Legends</h3>
+                        <p class="text-gray-300 mb-4">Battle Royale Hero Shooter by Respawn Entertainment / EA</p>
+                        <button class="px-4 py-2 btn-primary rounded-lg bg-neon-blue text-dark-bg font-bold">Join Tournament</button>
                     </div>
                 </div>
             </div>
@@ -157,16 +198,16 @@
                     <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
                         <i class="fab fa-twitter text-xl"></i>
                     </a>
-                    <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                    <a href="#" aria-label="discord" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
                         <i class="fab fa-discord text-xl"></i>
                     </a>
-                    <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                    <a href="#" aria-label="instagram" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
                         <i class="fab fa-instagram text-xl"></i>
                     </a>
-                    <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                    <a href="#" aria-label="twitch" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
                         <i class="fab fa-twitch text-xl"></i>
                     </a>
-                    <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                    <a href="#" aria-label="youtube" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
                         <i class="fab fa-youtube text-xl"></i>
                     </a>
                 </div>

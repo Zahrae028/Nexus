@@ -70,7 +70,7 @@
 
     <!-- Mobile Menu -->
     <div class="mobile-menu hidden">
-        <button class="mobile-menu-close">
+        <button class="mobile-menu-close" aria-label="menu">
             <i class="fas fa-times"></i>
         </button>
         <a href="../index.html">Home</a>
@@ -80,27 +80,27 @@
         <a href="../pages/tournaments.html">Tournaments</a>
         <a href="../pages/contacts.html">Contact</a>
         <div class="mt-8 flex flex-col space-y-4">
-            <button class="px-6 py-3 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Login</button>
-            <button class="px-6 py-3 rounded-lg btn-primary text-dark-bg font-bold">Sign Up</button>
+            <button onclick="window.location.href='../pages/log.html'" class="px-6 py-3 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Login</button>
+            <button onclick="window.location.href='../pages/sign.html'"  class="px-6 py-3 rounded-lg btn-primary text-dark-bg font-bold">Sign Up</button>
         </div>
     </div>
 
 
     <!-- Teams Section -->
-    <section id="teams" class="py-16">
+    <section id="teams" class="py-16 pt-24 pb-16 md:pt-32 md:pb-24 relative overflow-hidden">
         <div class="container mx-auto px-6">
             <h2 class="text-3xl md:text-4xl font-orbitron font-bold text-center mb-4 section-title">TOP TEAMS</h2>
             <p class="text-center text-gray-400 max-w-2xl mx-auto mb-12">Follow the best esports organizations and their journey to victory.</p>
             
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <div class="bg-card-bg rounded-xl overflow-hidden card-hover border border-gray-800">
-                    <div class="h-48 bg-gradient-to-r from-blue-500 to-purple-600 relative">
+                    <div class="h-48 bg-orange-600  relative">
                         <div class="absolute -bottom-10 left-1/2 transform -translate-x-1/2 w-20 h-20 rounded-full bg-dark-bg border-4 border-neon-blue overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1593696954577-ab3d39317b97?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=706&q=80" alt="Team Phoenix" class="w-full h-full object-cover">
+                            <img src="../images/Leading Esports Performance _ Fnatic - Fnatic (1).jpg" alt="Team Phoenix" class="w-full h-full object-cover">
                         </div>
                     </div>
                     <div class="pt-12 pb-6 px-6 text-center">
-                        <h3 class="text-xl font-bold mb-2">Team Phoenix</h3>
+                        <h3 class="text-xl font-bold mb-2">FNATIC</h3>
                         <p class="text-gray-400 mb-4">Professional Valorant Team</p>
                         <div class="flex justify-center space-x-4">
                             <span class="px-3 py-1 bg-dark-bg rounded-full text-sm">#1 NA</span>
@@ -110,13 +110,13 @@
                 </div>
                 
                 <div class="bg-card-bg rounded-xl overflow-hidden card-hover border border-gray-800">
-                    <div class="h-48 bg-gradient-to-r from-green-500 to-blue-600 relative">
+                    <div class="h-48 bg-red-600 relative">
                         <div class="absolute -bottom-10 left-1/2 transform -translate-x-1/2 w-20 h-20 rounded-full bg-dark-bg border-4 border-neon-blue overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Shadow Wolves" class="w-full h-full object-cover">
+                            <img src="../images/Verizon Becomes Exclusive 5G Partner of World's Famous Esports Company FaZe Clan.jpg" alt="Shadow Wolves" class="w-full h-full object-cover">
                         </div>
                     </div>
                     <div class="pt-12 pb-6 px-6 text-center">
-                        <h3 class="text-xl font-bold mb-2">Shadow Wolves</h3>
+                        <h3 class="text-xl font-bold mb-2">FaZe Clan</h3>
                         <p class="text-gray-400 mb-4">Professional CS:GO Team</p>
                         <div class="flex justify-center space-x-4">
                             <span class="px-3 py-1 bg-dark-bg rounded-full text-sm">#1 EU</span>
@@ -126,13 +126,13 @@
                 </div>
                 
                 <div class="bg-card-bg rounded-xl overflow-hidden card-hover border border-gray-800">
-                    <div class="h-48 bg-gradient-to-r from-red-500 to-yellow-500 relative">
+                    <div class="h-48 bg-black relative">
                         <div class="absolute -bottom-10 left-1/2 transform -translate-x-1/2 w-20 h-20 rounded-full bg-dark-bg border-4 border-neon-blue overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1580327344181-c1163234e5a0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Dragon Fury" class="w-full h-full object-cover">
+                            <img src="../images/téléchargement (1).jpg" alt="Dragon Fury" class="w-full h-full object-cover">
                         </div>
                     </div>
                     <div class="pt-12 pb-6 px-6 text-center">
-                        <h3 class="text-xl font-bold mb-2">Dragon Fury</h3>
+                        <h3 class="text-xl font-bold mb-2">T1</h3>
                         <p class="text-gray-400 mb-4">Professional League Team</p>
                         <div class="flex justify-center space-x-4">
                             <span class="px-3 py-1 bg-dark-bg rounded-full text-sm">#1 Asia</span>
@@ -170,16 +170,16 @@
                     <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
                         <i class="fab fa-twitter text-xl"></i>
                     </a>
-                    <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                    <a href="#" aria-label="discord" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
                         <i class="fab fa-discord text-xl"></i>
                     </a>
-                    <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                    <a href="#" aria-label="instagram" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
                         <i class="fab fa-instagram text-xl"></i>
                     </a>
-                    <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                    <a href="#" aria-label="twitch" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
                         <i class="fab fa-twitch text-xl"></i>
                     </a>
-                    <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                    <a href="#" aria-label="youtube" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
                         <i class="fab fa-youtube text-xl"></i>
                     </a>
                 </div>
