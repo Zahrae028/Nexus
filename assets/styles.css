@@ -78,6 +78,7 @@ body {
 
 .nav-link {
     position: relative;
+    font-size: 13px;
 }
 
 .nav-link::after {
@@ -132,7 +133,7 @@ body {
 .mobile-menu a {
     display: block;
     padding: 1rem 2rem;
-    font-size: clamp(0.8rem, 2vw, 1rem);
+    font-size: clamp(0.7rem, 2vw, 0.9rem);
     font-weight: 600;
     color: white;
     text-decoration: none;
@@ -206,7 +207,7 @@ body {
             border: 1px solid #2d2d5a;
             transition: all 0.3s ease;
         }
-.p-6{
+.sp{
     display: flex;
     justify-content: space-between;
     flex-direction: column;
